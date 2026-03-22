@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+streamlit
+tensorflow
+joblib
+plotly
+xgboost
+streamlit-lottie

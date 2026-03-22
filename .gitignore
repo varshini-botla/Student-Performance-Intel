@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.h5
+*.pkl
+*.npy
+# Keep the models folder but ignore large binary artifacts if preferred
+# However, for a student project, small .pkl files are often included.
+# I'll let the user decide but for now, I'll ignore common artifacts if they're too large.
